@@ -1,0 +1,1 @@
+This content go in myfile using fs.writefile
