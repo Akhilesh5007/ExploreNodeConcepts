@@ -1,6 +1,9 @@
 {
+  "type": "module",
+  
   "dependencies": {
     "color": "^5.0.2",
+    "express": "^5.1.0",
     "nodemon": "^3.1.10"
   }
 }
